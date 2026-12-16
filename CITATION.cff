@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it together with the Olist dataset."
+title: "Olist Delivery Performance: SQL + Power BI"
+type: software
+authors:
+  - alias: "ashmita-hcs267006-stack"
+repository-code: "https://github.com/ashmita-hcs267006-stack/olist-delivery-performance-sql-powerbi"
+license: MIT
+references:
+  - type: dataset
+    title: "Brazilian E-Commerce Public Dataset by Olist"
+    authors:
+      - name: "Olist"
+    url: "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+    license: CC-BY-NC-SA-4.0
