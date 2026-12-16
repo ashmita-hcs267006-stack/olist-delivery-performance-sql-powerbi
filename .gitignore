@@ -4,10 +4,6 @@ data/*.db
 data/*.sqlite
 data/results/07_export_fact_orders.csv
 
-# Power BI local caches and machine-specific settings
-**/.pbi/localSettings.json
-**/.pbi/cache.abf
-
 # Python / OS
 __pycache__/
 *.pyc

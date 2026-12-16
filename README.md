@@ -6,7 +6,7 @@ built with **SQL (SQLite, window functions and CTEs)** and a two-page **Power BI
 
 ![Monthly revenue and late rate](images/01_monthly_revenue_and_late_rate.png)
 
-> **Tools:** SQL (SQLite dialect) · Power BI (`.pbix` and text-based `.pbip` project) · PowerShell · Python (verification and charts)
+> **Tools:** SQL (SQLite dialect) · Power BI (`.pbix`) · PowerShell · Python (verification and charts)
 > **Dataset:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, CC BY-NC-SA 4.0). Raw data is **not** in this repo; see [data/README.md](data/README.md).
 
 ## Business problem
@@ -63,8 +63,7 @@ rate from 6.8% to 4% would mean roughly 2,700 fewer late orders over this period
 [`power_bi/OlistDelivery.pbix`](power_bi/OlistDelivery.pbix) has two pages, *Sales overview* (KPI cards,
 revenue and late rate by month, top categories, state slicer) and *Delivery and reviews* (late rate and volume by state,
 bad-review rate by delivery band, seller-vs-carrier root cause, recommendation). The data is embedded; open it in
-Power BI Desktop. The same report as text files is in [`power_bi/pbip/`](power_bi/pbip/). See
-[power_bi/README.md](power_bi/README.md). The README images are matplotlib charts of the SQL output, not
+Power BI Desktop. See [power_bi/README.md](power_bi/README.md). The README images are matplotlib charts of the SQL output, not
 Power BI screenshots (none were exported).
 
 ## Repository structure
@@ -72,7 +71,7 @@ Power BI screenshots (none were exported).
 ```
 sql/            numbered SQL scripts (views, five questions, data checks, BI export)
 data/results/   query outputs as CSV (small); data/README.md = how to get the raw data
-power_bi/       OlistDelivery.pbix and the text-based pbip project
+power_bi/       OlistDelivery.pbix (report with embedded data)
 scripts/        run_analysis.ps1: builds SQLite DB from the raw CSVs and writes all results (Windows)
 tools/          verify_sql.py (cross-platform re-run + compare), make_figures.py (README charts)
 docs/           data dictionary, schema diagram, methodology, limitations
@@ -94,8 +93,7 @@ images/         charts used in this README
 - All six result queries (Q1-Q5 and the data checks) were re-run with Python's `sqlite3` against the raw CSVs and
   **matched the committed CSVs exactly**; the export script produced 96,203 rows.
 - The Power BI file was opened and checked by the author in Power BI Desktop, per the original project notes.
-  It was **not** re-opened as part of this packaging, and the `.pbip` copy had its CSV file names
-  updated to the new numbered names without re-opening it in Power BI.
+  It was **not** re-opened as part of this packaging. The author's text-based `.pbip` version of the report is not included.
 - `scripts/run_analysis.ps1` was not re-run during packaging.
 
 ## Limitations
