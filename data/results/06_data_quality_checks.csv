@@ -1,0 +1,10 @@
+check_name,value
+review rows,100000
+distinct orders reviewed,99441
+reviews with no matching order,0
+delivered in-scope orders,96203
+in-scope orders without a review,0
+late orders: % reviewed before arrival,74.8
+"late, reviewed after arrival: % scoring 1-2",25.5
+"late, reviewed before arrival: % scoring 1-2",75.5
+RJ late orders: % where seller met deadline,78.1

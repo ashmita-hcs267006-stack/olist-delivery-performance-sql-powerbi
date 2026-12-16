@@ -1,0 +1,5 @@
+delivery,seller_handover,orders,pct_within_delivery,pct_within_handover,avg_handover_days,avg_transit_days
+Late,Seller missed deadline,1811,27.7,21.1,13.8,18.4
+Late,Seller met deadline,4719,72.3,5.4,3.1,31.6
+On time,Seller missed deadline,6770,7.5,78.9,8.4,7.7
+On time,Seller met deadline,82902,92.5,94.6,2.5,8.0
